@@ -16,6 +16,10 @@ def div(a,b): 1usage
     return a / b
 
 
+def pow(a,b): 1usage new*
+    return a ** b
+
+
 def main(): 1usage
     while input("Для продолжения нажмите enter, для выхода q") !='q':
         a = int(input("Введите первое число -> "))
@@ -30,6 +34,8 @@ def main(): 1usage
             print(mul(a,b))
         elif c == "/":
             print(div(a,b))
+        elif c == "^"
+            print(pow(a,b))
         else:
             print("Что-то не так, попробуй еще раз")
 
